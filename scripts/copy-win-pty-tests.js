@@ -10,15 +10,7 @@ const REPO = 'https://github.com/rprichard/winpty'
 const COMMIT = '7e59fe2d09adf0fa2aa606492e7ca98efbc5184e'
 
 const getTestName = (line) => {
-  return (
-    'win-pty-' +
-    line
-      .toLowerCase()
-      .trim()
-      .replaceAll(' ', '-')
-      .replaceAll('/', '-')
-      .replace('.cc', '')
-  )
+  return 'win-pty-' + line.toLowerCase().trim().replaceAll(' ', '-').replaceAll('/', '-').replace('.cc', '')
 }
 
 const getAllTests = async (folder) => {
