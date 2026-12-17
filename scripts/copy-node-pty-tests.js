@@ -10,15 +10,7 @@ const REPO = 'https://github.com/microsoft/node-pty'
 const COMMIT = '5278274ee2bfa2b8325d3ee7595ea0842a77d0d7'
 
 const getTestName = (line) => {
-  return (
-    'node-pty-' +
-    line
-      .toLowerCase()
-      .trim()
-      .replaceAll(' ', '-')
-      .replaceAll('/', '-')
-      .replace('.cc', '')
-  )
+  return 'node-pty-' + line.toLowerCase().trim().replaceAll(' ', '-').replaceAll('/', '-').replace('.cc', '')
 }
 
 const getAllTests = async (folder) => {
