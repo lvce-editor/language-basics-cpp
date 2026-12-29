@@ -324,7 +324,7 @@ Whitespace
 Punctuation
 NewLine
 Whitespace
-VariableName
+Type
 Whitespace
 VariableName
 Punctuation
@@ -374,7 +374,7 @@ NewLine
 Whitespace
 Keyword
 Whitespace
-VariableName
+Macro
 Whitespace
 VariableName
 Whitespace
@@ -382,7 +382,7 @@ Punctuation
 Whitespace
 Function
 Punctuation
-VariableName
+Macro
 Punctuation
 Punctuation
 NewLine
@@ -428,7 +428,6 @@ Punctuation
 Function
 Punctuation
 Numeric
-VariableName
 Punctuation
 Whitespace
 VariableName
@@ -441,7 +440,6 @@ Punctuation
 Function
 Punctuation
 Numeric
-VariableName
 Punctuation
 Whitespace
 VariableName
@@ -524,7 +522,7 @@ Keyword
 Punctuation
 Keyword
 Punctuation
-VariableName
+Macro
 Punctuation
 Punctuation
 Punctuation
@@ -540,7 +538,7 @@ Punctuation
 Punctuation
 NewLine
 Whitespace
-VariableName
+Macro
 Whitespace
 Punctuation
 VariableName
@@ -549,7 +547,7 @@ Punctuation
 Whitespace
 KeywordNew
 Whitespace
-VariableName
+Macro
 Punctuation
 VariableName
 Whitespace
@@ -567,7 +565,7 @@ Whitespace
 Punctuation
 Punctuation
 Whitespace
-VariableName
+Macro
 Punctuation
 Punctuation
 NewLine
@@ -586,7 +584,7 @@ Punctuation
 Whitespace
 Keyword
 Punctuation
-VariableName
+Macro
 Punctuation
 Punctuation
 Punctuation
@@ -614,14 +612,14 @@ Punctuation
 Whitespace
 Keyword
 Punctuation
-VariableName
+Macro
 Punctuation
 Punctuation
 Punctuation
 NewLine
 NewLine
 Whitespace
-VariableName
+Macro
 Whitespace
 VariableName
 Whitespace
@@ -638,7 +636,7 @@ Punctuation
 Punctuation
 NewLine
 Whitespace
-VariableName
+Macro
 Whitespace
 VariableName
 Whitespace
@@ -655,7 +653,7 @@ Punctuation
 Punctuation
 NewLine
 Whitespace
-VariableName
+Macro
 Whitespace
 VariableName
 Whitespace
@@ -695,7 +693,7 @@ Punctuation
 Punctuation
 NewLine
 Whitespace
-VariableName
+Macro
 Whitespace
 VariableName
 Whitespace
@@ -749,7 +747,9 @@ Punctuation
 Punctuation
 Whitespace
 VariableName
-Text
+String
+Punctuation
+Punctuation
 NewLine
 Whitespace
 Function
@@ -775,7 +775,9 @@ Punctuation
 Punctuation
 Whitespace
 VariableName
-Text
+String
+Punctuation
+Punctuation
 NewLine
 Whitespace
 Function

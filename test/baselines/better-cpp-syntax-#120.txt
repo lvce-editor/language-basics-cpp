@@ -51,7 +51,6 @@ VariableName
 NewLine
 Whitespace
 Numeric
-Text
 NewLine
 Whitespace
 Numeric

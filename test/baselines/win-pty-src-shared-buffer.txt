@@ -148,18 +148,18 @@ Keyword
 Whitespace
 Keyword
 Whitespace
-VariableName
+Type
 Whitespace
 Punctuation
 Whitespace
-VariableName
+Type
 Whitespace
 Punctuation
 Whitespace
-VariableName
+PropertyName
 Punctuation
 Whitespace
-VariableName
+PropertyName
 Punctuation
 Whitespace
 VariableName
@@ -353,7 +353,7 @@ Punctuation
 Punctuation
 Function
 Punctuation
-VariableName
+Type
 Whitespace
 VariableName
 Punctuation
@@ -387,7 +387,7 @@ Punctuation
 Punctuation
 Function
 Punctuation
-VariableName
+Type
 Whitespace
 VariableName
 Punctuation
@@ -426,7 +426,7 @@ Function
 Punctuation
 Keyword
 Whitespace
-VariableName
+Type
 Whitespace
 Punctuation
 VariableName
@@ -454,7 +454,7 @@ Function
 Punctuation
 VariableName
 Punctuation
-VariableName
+Type
 Punctuation
 Punctuation
 VariableName
@@ -470,7 +470,7 @@ Punctuation
 Whitespace
 Keyword
 Punctuation
-VariableName
+Type
 Punctuation
 Whitespace
 Punctuation
@@ -596,7 +596,7 @@ NewLine
 Punctuation
 NewLine
 NewLine
-VariableName
+Type
 Whitespace
 VariableName
 Punctuation
@@ -632,7 +632,7 @@ KeywordReturn
 Whitespace
 VariableName
 Punctuation
-VariableName
+Type
 Punctuation
 Punctuation
 Punctuation
@@ -641,7 +641,7 @@ NewLine
 Punctuation
 NewLine
 NewLine
-VariableName
+Type
 Whitespace
 VariableName
 Punctuation
@@ -677,7 +677,7 @@ KeywordReturn
 Whitespace
 VariableName
 Punctuation
-VariableName
+Type
 Punctuation
 Punctuation
 Punctuation
@@ -723,7 +723,7 @@ NewLine
 Whitespace
 Keyword
 Whitespace
-VariableName
+Type
 Whitespace
 VariableName
 Whitespace
@@ -731,7 +731,7 @@ Punctuation
 Whitespace
 VariableName
 Punctuation
-VariableName
+Type
 Punctuation
 Punctuation
 Punctuation
@@ -745,13 +745,13 @@ Whitespace
 Punctuation
 Punctuation
 Whitespace
-VariableName
+Macro
 Whitespace
 Punctuation
 Whitespace
 Keyword
 Punctuation
-VariableName
+Type
 Punctuation
 Punctuation
 Punctuation
@@ -801,7 +801,7 @@ Punctuation
 Whitespace
 Keyword
 Punctuation
-VariableName
+Type
 Punctuation
 Punctuation
 NewLine

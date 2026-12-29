@@ -44,7 +44,7 @@ Punctuation
 Whitespace
 Function
 Punctuation
-VariableName
+Macro
 Punctuation
 Punctuation
 NewLine
@@ -68,7 +68,7 @@ Punctuation
 VariableName
 Punctuation
 Whitespace
-VariableName
+Macro
 Punctuation
 Punctuation
 Punctuation

@@ -92,7 +92,7 @@ Punctuation
 NewLine
 NewLine
 Whitespace
-VariableName
+Macro
 Whitespace
 VariableName
 Whitespace
@@ -173,7 +173,7 @@ Whitespace
 Punctuation
 NewLine
 Whitespace
-VariableName
+Macro
 Whitespace
 VariableName
 Whitespace
@@ -184,7 +184,7 @@ Punctuation
 Punctuation
 NewLine
 Whitespace
-VariableName
+Macro
 Whitespace
 VariableName
 Whitespace
@@ -286,7 +286,7 @@ Punctuation
 NewLine
 NewLine
 Whitespace
-VariableName
+Macro
 Whitespace
 VariableName
 Whitespace
@@ -309,7 +309,7 @@ Whitespace
 VariableName
 Punctuation
 Whitespace
-VariableName
+Macro
 Punctuation
 Punctuation
 NewLine

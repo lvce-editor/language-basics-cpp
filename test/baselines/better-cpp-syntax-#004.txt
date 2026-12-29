@@ -1,5 +1,4 @@
 Numeric
-Text
 NewLine
 VariableName
 Punctuation
@@ -10,13 +9,13 @@ Numeric
 VariableName
 NewLine
 Numeric
-Text
+VariableName
 NewLine
 Numeric
-Text
 NewLine
 Numeric
-Text
+String
+Numeric
 NewLine
 Numeric
 VariableName
@@ -31,4 +30,3 @@ Numeric
 Text
 NewLine
 Numeric
-Text

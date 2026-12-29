@@ -1,4 +1,4 @@
-VariableName
+Type
 Whitespace
 Function
 Punctuation

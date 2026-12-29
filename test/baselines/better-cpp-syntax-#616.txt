@@ -14,7 +14,7 @@ NewLine
 Whitespace
 Macro
 Whitespace
-VariableName
+Macro
 NewLine
 Whitespace
 NewLine

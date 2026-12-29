@@ -33,7 +33,7 @@ Text
 NewLine
 Keyword
 Whitespace
-VariableName
+Type
 Whitespace
 Punctuation
 NewLine
@@ -44,7 +44,7 @@ VariableName
 Whitespace
 Punctuation
 Whitespace
-VariableName
+PropertyName
 Punctuation
 NewLine
 Whitespace
@@ -54,10 +54,10 @@ VariableName
 Whitespace
 Punctuation
 Whitespace
-VariableName
+PropertyName
 Punctuation
 Punctuation
-VariableName
+PropertyName
 Punctuation
 NewLine
 Whitespace

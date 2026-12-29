@@ -12,7 +12,7 @@ String
 NewLine
 NewLine
 NewLine
-VariableName
+Type
 Whitespace
 Function
 Punctuation
@@ -27,7 +27,7 @@ Punctuation
 Punctuation
 Punctuation
 NewLine
-VariableName
+Type
 Whitespace
 Function
 Punctuation
@@ -44,7 +44,7 @@ Punctuation
 Punctuation
 Punctuation
 NewLine
-VariableName
+Type
 Whitespace
 Function
 Punctuation
@@ -57,7 +57,7 @@ Punctuation
 Punctuation
 Punctuation
 NewLine
-VariableName
+Type
 Whitespace
 Function
 Punctuation
@@ -68,7 +68,7 @@ Punctuation
 Punctuation
 Punctuation
 NewLine
-VariableName
+Type
 Whitespace
 Function
 Punctuation

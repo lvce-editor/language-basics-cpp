@@ -11,7 +11,7 @@ Whitespace
 Punctuation
 Keyword
 Whitespace
-VariableName
+Type
 Punctuation
 NewLine
 Keyword
@@ -35,7 +35,7 @@ Punctuation
 Numeric
 Punctuation
 Whitespace
-VariableName
+Macro
 Whitespace
 VariableName
 Punctuation

@@ -44,7 +44,7 @@ Comment
 NewLine
 Whitespace
 Punctuation
-VariableName
+Macro
 Punctuation
 Punctuation
 Whitespace

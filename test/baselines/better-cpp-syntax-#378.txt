@@ -8,7 +8,7 @@ Comment
 NewLine
 Keyword
 Whitespace
-VariableName
+Type
 Whitespace
 Punctuation
 VariableName
@@ -22,7 +22,7 @@ Comment
 NewLine
 Keyword
 Whitespace
-VariableName
+Type
 Whitespace
 Punctuation
 VariableName
@@ -35,7 +35,7 @@ Comment
 NewLine
 Keyword
 Whitespace
-VariableName
+Type
 Whitespace
 Punctuation
 VariableName
