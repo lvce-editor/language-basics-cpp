@@ -105,7 +105,7 @@ Function
 Punctuation
 NewLine
 Whitespace
-VariableName
+Macro
 Whitespace
 VariableName
 Punctuation
@@ -173,7 +173,7 @@ Punctuation
 VariableName
 Punctuation
 Whitespace
-VariableName
+Macro
 Punctuation
 Whitespace
 VariableName
@@ -228,7 +228,7 @@ Punctuation
 VariableName
 Punctuation
 Whitespace
-VariableName
+Macro
 Punctuation
 Punctuation
 NewLine
@@ -292,7 +292,7 @@ Punctuation
 Punctuation
 NewLine
 Whitespace
-VariableName
+Type
 Whitespace
 VariableName
 Punctuation
@@ -507,7 +507,7 @@ Whitespace
 Punctuation
 Punctuation
 Whitespace
-VariableName
+Macro
 Punctuation
 Whitespace
 Punctuation
@@ -567,7 +567,7 @@ Punctuation
 NewLine
 NewLine
 Whitespace
-VariableName
+Macro
 Whitespace
 VariableName
 Whitespace
@@ -577,7 +577,7 @@ Numeric
 Punctuation
 NewLine
 Whitespace
-VariableName
+Macro
 Whitespace
 VariableName
 Whitespace
@@ -604,7 +604,7 @@ Punctuation
 VariableName
 Punctuation
 Whitespace
-VariableName
+Macro
 Punctuation
 Punctuation
 NewLine
@@ -625,7 +625,7 @@ Punctuation
 Whitespace
 VariableName
 Punctuation
-VariableName
+Macro
 Punctuation
 Punctuation
 VariableName
@@ -651,7 +651,7 @@ Whitespace
 Punctuation
 Punctuation
 Whitespace
-VariableName
+Macro
 Punctuation
 Whitespace
 Punctuation

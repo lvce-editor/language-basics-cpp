@@ -48,7 +48,7 @@ Keyword
 Whitespace
 Keyword
 Whitespace
-VariableName
+Macro
 Whitespace
 Punctuation
 Whitespace
@@ -59,7 +59,7 @@ Keyword
 Whitespace
 Keyword
 Whitespace
-VariableName
+Macro
 Whitespace
 Punctuation
 Whitespace
@@ -179,10 +179,10 @@ Punctuation
 Punctuation
 Punctuation
 Whitespace
-VariableName
+Macro
 Punctuation
 Whitespace
-VariableName
+Macro
 Punctuation
 Whitespace
 Numeric

@@ -41,7 +41,7 @@ String
 Punctuation
 Punctuation
 NewLine
-VariableName
+Macro
 Punctuation
 Function
 Punctuation

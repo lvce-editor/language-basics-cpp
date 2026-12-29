@@ -7,7 +7,7 @@ VariableName
 Whitespace
 Punctuation
 Whitespace
-Text
+String
 NewLine
 Punctuation
 Punctuation

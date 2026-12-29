@@ -354,7 +354,7 @@ NewLine
 NewLine
 Keyword
 Whitespace
-VariableName
+Type
 Whitespace
 Punctuation
 NewLine
@@ -374,7 +374,7 @@ NewLine
 Whitespace
 Keyword
 Whitespace
-VariableName
+Type
 Whitespace
 Punctuation
 NewLine
@@ -416,7 +416,7 @@ NewLine
 Whitespace
 Punctuation
 Whitespace
-VariableName
+PropertyName
 Punctuation
 NewLine
 Whitespace
@@ -429,7 +429,7 @@ Comment
 Comment
 NewLine
 Whitespace
-VariableName
+PropertyName
 Punctuation
 NewLine
 NewLine
@@ -500,7 +500,7 @@ Function
 Punctuation
 Keyword
 Whitespace
-VariableName
+PropertyName
 Punctuation
 Whitespace
 Keyword
@@ -539,7 +539,7 @@ Function
 Punctuation
 Keyword
 Whitespace
-VariableName
+PropertyName
 Punctuation
 Whitespace
 Keyword
@@ -569,7 +569,7 @@ NewLine
 Whitespace
 Keyword
 Whitespace
-VariableName
+PropertyName
 Punctuation
 NewLine
 NewLine
@@ -596,7 +596,7 @@ Punctuation
 Punctuation
 Keyword
 Whitespace
-VariableName
+PropertyName
 Punctuation
 Whitespace
 Keyword

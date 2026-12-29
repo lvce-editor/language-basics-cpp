@@ -1,6 +1,6 @@
 Keyword
 Whitespace
-VariableName
+Macro
 Punctuation
 Punctuation
 Function

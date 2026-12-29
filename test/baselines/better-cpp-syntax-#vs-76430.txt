@@ -51,7 +51,7 @@ NewLine
 NewLine
 Macro
 Whitespace
-VariableName
+Macro
 Whitespace
 Keyword
 Whitespace

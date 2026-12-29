@@ -3,9 +3,9 @@ Comment
 NewLine
 Macro
 Whitespace
-VariableName
+Macro
 NewLine
-VariableName
+Type
 Whitespace
 VariableName
 NewLine
@@ -13,7 +13,7 @@ Macro
 NewLine
 Keyword
 Whitespace
-VariableName
+Type
 NewLine
 Macro
 Whitespace

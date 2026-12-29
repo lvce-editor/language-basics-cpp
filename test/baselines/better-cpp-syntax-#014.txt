@@ -1,6 +1,6 @@
 Keyword
 Whitespace
-VariableName
+Type
 NewLine
 Punctuation
 Punctuation
@@ -9,7 +9,7 @@ NewLine
 NewLine
 Keyword
 Whitespace
-VariableName
+Type
 Whitespace
 Punctuation
 Whitespace

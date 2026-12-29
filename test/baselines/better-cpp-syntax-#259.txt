@@ -13,7 +13,7 @@ NewLine
 NewLine
 Keyword
 Whitespace
-VariableName
+Type
 Punctuation
 NewLine
 Keyword

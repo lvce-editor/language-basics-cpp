@@ -1,5 +1,5 @@
 Macro
 Whitespace
-VariableName
+Macro
 Whitespace
 Numeric

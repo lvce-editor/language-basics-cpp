@@ -1,4 +1,4 @@
-VariableName
+Type
 Whitespace
 VariableName
 Punctuation
@@ -9,7 +9,7 @@ Punctuation
 VariableName
 Punctuation
 NewLine
-VariableName
+Type
 Whitespace
 VariableName
 Punctuation
@@ -19,7 +19,7 @@ VariableName
 Punctuation
 NewLine
 NewLine
-VariableName
+Type
 Whitespace
 Keyword
 Punctuation
@@ -33,7 +33,7 @@ Whitespace
 VariableName
 Punctuation
 NewLine
-VariableName
+Type
 Whitespace
 VariableName
 Whitespace

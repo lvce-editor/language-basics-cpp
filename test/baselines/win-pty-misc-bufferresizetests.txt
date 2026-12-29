@@ -21,7 +21,7 @@ Whitespace
 Punctuation
 NewLine
 Whitespace
-VariableName
+Macro
 Whitespace
 VariableName
 Punctuation
@@ -33,7 +33,7 @@ Function
 Punctuation
 Function
 Punctuation
-VariableName
+Macro
 Punctuation
 Punctuation
 Whitespace

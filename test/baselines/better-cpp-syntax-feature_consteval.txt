@@ -31,7 +31,7 @@ NewLine
 Punctuation
 NewLine
 NewLine
-VariableName
+Type
 Whitespace
 Keyword
 Whitespace

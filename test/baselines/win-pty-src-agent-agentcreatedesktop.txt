@@ -99,7 +99,7 @@ Whitespace
 Punctuation
 NewLine
 Whitespace
-VariableName
+Type
 Whitespace
 VariableName
 Punctuation
@@ -109,7 +109,7 @@ VariableName
 Punctuation
 VariableName
 Punctuation
-VariableName
+Type
 Punctuation
 Punctuation
 Numeric
@@ -130,7 +130,7 @@ NewLine
 NewLine
 Keyword
 Whitespace
-VariableName
+Type
 Whitespace
 Punctuation
 Whitespace
@@ -146,7 +146,7 @@ NewLine
 Whitespace
 Function
 Punctuation
-VariableName
+Macro
 Whitespace
 VariableName
 Punctuation
@@ -169,7 +169,7 @@ Punctuation
 VariableName
 Punctuation
 Whitespace
-VariableName
+PropertyName
 Punctuation
 NewLine
 NewLine
@@ -190,16 +190,16 @@ Punctuation
 NewLine
 NewLine
 Whitespace
-VariableName
+Type
 Whitespace
-VariableName
+PropertyName
 Punctuation
 NewLine
 Whitespace
 VariableName
 Whitespace
 Punctuation
-VariableName
+PropertyName
 Punctuation
 NewLine
 Punctuation
@@ -211,7 +211,7 @@ Punctuation
 Punctuation
 Function
 Punctuation
-VariableName
+Macro
 Whitespace
 VariableName
 Punctuation
@@ -318,7 +318,7 @@ VariableName
 Punctuation
 VariableName
 Punctuation
-VariableName
+Type
 Punctuation
 Punctuation
 Numeric
@@ -405,7 +405,7 @@ Keyword
 Whitespace
 Function
 Punctuation
-VariableName
+Macro
 Whitespace
 VariableName
 Punctuation
@@ -418,7 +418,7 @@ Whitespace
 Punctuation
 NewLine
 Whitespace
-VariableName
+Type
 Whitespace
 Function
 Punctuation

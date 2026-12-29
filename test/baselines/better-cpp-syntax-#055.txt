@@ -1,13 +1,13 @@
 Keyword
 Whitespace
-VariableName
+Type
 Whitespace
 Punctuation
 Whitespace
 VariableName
 Punctuation
 Punctuation
-VariableName
+Type
 Whitespace
 Punctuation
 NewLine
@@ -21,7 +21,7 @@ Function
 Punctuation
 Keyword
 Whitespace
-VariableName
+Type
 Punctuation
 Punctuation
 VariableName

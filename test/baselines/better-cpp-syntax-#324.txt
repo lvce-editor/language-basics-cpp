@@ -80,7 +80,7 @@ VariableName
 Whitespace
 Punctuation
 Whitespace
-VariableName
+Macro
 Punctuation
 Whitespace
 Text

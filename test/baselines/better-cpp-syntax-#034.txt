@@ -15,9 +15,9 @@ Punctuation
 Whitespace
 Punctuation
 Whitespace
-VariableName
+Macro
 Whitespace
 Punctuation
 Whitespace
-VariableName
+Macro
 Punctuation

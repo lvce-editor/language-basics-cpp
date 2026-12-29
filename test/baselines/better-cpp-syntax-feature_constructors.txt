@@ -1,6 +1,6 @@
 Keyword
 Whitespace
-VariableName
+Type
 NewLine
 Punctuation
 NewLine
@@ -21,12 +21,12 @@ Punctuation
 NewLine
 Keyword
 Whitespace
-VariableName
+Type
 NewLine
 Punctuation
 NewLine
 Whitespace
-VariableName
+Type
 Whitespace
 Function
 Punctuation
@@ -44,7 +44,7 @@ Punctuation
 NewLine
 Keyword
 Whitespace
-VariableName
+Type
 NewLine
 Punctuation
 NewLine
@@ -68,7 +68,7 @@ Punctuation
 NewLine
 Keyword
 Whitespace
-VariableName
+Type
 NewLine
 Punctuation
 NewLine
@@ -123,7 +123,7 @@ NewLine
 NewLine
 Keyword
 Whitespace
-VariableName
+Type
 NewLine
 Punctuation
 NewLine
@@ -154,7 +154,7 @@ NewLine
 NewLine
 Keyword
 Whitespace
-VariableName
+Type
 NewLine
 Punctuation
 NewLine

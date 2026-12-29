@@ -54,7 +54,7 @@ Punctuation
 Punctuation
 NewLine
 Whitespace
-VariableName
+Type
 Whitespace
 Function
 Punctuation

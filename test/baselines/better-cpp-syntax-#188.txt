@@ -11,7 +11,7 @@ Function
 Punctuation
 VariableName
 Punctuation
-VariableName
+Type
 Punctuation
 Punctuation
 VariableName
@@ -23,7 +23,7 @@ Punctuation
 Whitespace
 VariableName
 Punctuation
-VariableName
+Type
 Punctuation
 Punctuation
 VariableName
